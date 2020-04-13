@@ -7,8 +7,8 @@ Realitza extracció dels preus de la vivenda de les localitats d'espanya de la p
 
 # Autors
 
-Sílvia Benet
-Marc Garrido
+* Sílvia Benet
+* Marc Garrido
 
 # Fitxers
 
